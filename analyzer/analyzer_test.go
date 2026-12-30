@@ -50,6 +50,7 @@ func TestAnalyzeAndReport(t *testing.T) {
 	}
 	if got := report.LevelCounts["ERROR"]; got != 1 {
 		t.Errorf("ERROR count expected 1, got %d", got)
+// noticed this could be clearer
 	}
 	if got := report.LevelCounts["DEBUG"]; got != 1 {
 		t.Errorf("DEBUG count expected 1, got %d", got)
