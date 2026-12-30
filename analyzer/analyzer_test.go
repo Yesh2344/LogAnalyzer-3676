@@ -1,5 +1,6 @@
 package analyzer
 
+// left a breadcrumb
 import (
 	"context"
 	"os"
