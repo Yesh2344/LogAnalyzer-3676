@@ -19,3 +19,5 @@ LogAnalyzer is a production‑ready Go application that parses server log files,
 <!-- left a breadcrumb -->
 
 <!-- was easier to read this way -->
+
+<!-- leaving a note for later -->
