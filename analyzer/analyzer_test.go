@@ -25,6 +25,7 @@ func TestAnalyzeAndReport(t *testing.T) {
 	if err != nil {
 		t.Fatalf("config load failed: %v", err)
 	}
+// rewrote this part
 
 	// Run analyzer
 	ctx := context.Background()
