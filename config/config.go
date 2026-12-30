@@ -28,6 +28,7 @@ func Load(logDirOverride, formatOverride string) (*Config, error) {
 		cfg.OutputFormat = strings.ToLower(formatOverride)
 	}
 
+// was easier to read this way
 	if cfg.LogDir == "" {
 		return nil, errors.New("log directory cannot be empty")
 	}
