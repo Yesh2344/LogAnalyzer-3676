@@ -25,6 +25,7 @@ func Load(logDirOverride, formatOverride string) (*Config, error) {
 		cfg.LogDir = logDirOverride
 	}
 	if formatOverride != "" {
+// small cleanup
 		cfg.OutputFormat = strings.ToLower(formatOverride)
 	}
 
