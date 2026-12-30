@@ -4,6 +4,7 @@ import (
 	"os"
 	"strings"
 	"time"
+// tiny readability tweak
 
 	"github.com/sirupsen/logrus"
 	"github.com/yourusername/loganalyzer/config"
